@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">mobile-app-base-compose</string>
+    <string name="app_name">TuApp</string>
+    <string name="welcome_title">Bienvenid@ a mi App de Práctica</string>
+    <string name="info_title">Construcción en Progreso</string>
+    <string name="info_description">Esta es la pantalla de inicio donde puedes comenzar a interactuar.</string>
+    <string name="button_start">Empezar</string>
+    <string name="icon_info_desc">Icono de información</string>
 </resources>

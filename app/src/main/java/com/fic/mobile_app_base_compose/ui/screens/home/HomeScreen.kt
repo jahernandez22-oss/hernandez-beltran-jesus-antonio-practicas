@@ -10,9 +10,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.dimensionResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
@@ -21,37 +22,37 @@ fun HomeScreen() {
         modifier = Modifier
             .fillMaxSize()
             .background(Color(0xFFF0F4F8))
-            .padding(24.dp),
+            .padding(dimensionResource(id = R.dimen.padding_large)),
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Bienvenid@ a mi App de Práctica",
+            text = stringResource(id = R.string.welcome_title),
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF1E88E5),
             modifier = Modifier
                 .align(Alignment.CenterHorizontally)
-                .padding(bottom = 24.dp)
+                .padding(bottom = dimensionResource(id = R.dimen.padding_large))
         )
 
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = 16.dp),
+                .padding(bottom = dimensionResource(id = R.dimen.padding_main)),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.Center
         ) {
             Icon(
                 imageVector = Icons.Filled.Info,
-                contentDescription = "Icono de información",
+                contentDescription = stringResource(id = R.string.icon_info_desc),
                 tint = Color(0xFF1E88E5),
-                modifier = Modifier.size(28.dp)
+                modifier = Modifier.size(dimensionResource(id = R.dimen.icon_size))
             )
 
-            Spacer(modifier = Modifier.width(8.dp))
+            Spacer(modifier = Modifier.width(dimensionResource(id = R.dimen.spacer_small)))
 
             Text(
-                text = "Construcción en Progreso",
+                text = stringResource(id = R.string.info_title),
                 fontSize = 20.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Color.DarkGray
@@ -59,13 +60,13 @@ fun HomeScreen() {
         }
 
         Text(
-            text = "Esta es la pantalla de inicio donde puedes comenzar a interactuar.",
+            text = stringResource(id = R.string.info_description),
             fontSize = 16.sp,
             textAlign = TextAlign.Center,
             color = Color.DarkGray,
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = 32.dp)
+                .padding(bottom = dimensionResource(id = R.dimen.padding_extra_large))
         )
 
         Button(
@@ -73,13 +74,13 @@ fun HomeScreen() {
             colors = ButtonDefaults.buttonColors(
                 containerColor = Color(0xFF1E88E5)
             ),
-            shape = RoundedCornerShape(12.dp),
+            shape = RoundedCornerShape(dimensionResource(id = R.dimen.corner_radius)),
             modifier = Modifier
                 .fillMaxWidth()
-                .height(50.dp)
+                .height(dimensionResource(id = R.dimen.button_height))
         ) {
             Text(
-                text = "Empezar",
+                text = stringResource(id = R.string.button_start),
                 fontSize = 18.sp,
                 color = Color.White
             )
