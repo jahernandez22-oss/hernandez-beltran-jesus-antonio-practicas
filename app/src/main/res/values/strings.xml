@@ -5,4 +5,11 @@
     <string name="info_description">Esta es la pantalla de inicio donde puedes comenzar a interactuar.</string>
     <string name="button_start">Empezar</string>
     <string name="icon_info_desc">Icono de información</string>
+
+    <string name="label_email">Correo:</string>
+    <string name="value_email">contacto@ejemplo.com</string>
+    <string name="label_phone">Teléfono:</string>
+    <string name="value_phone">+52 555 123 4567</string>
+    <string name="label_location">Ubicación:</string>
+    <string name="value_location">Culiacán, Sinaloa, México</string>
 </resources>

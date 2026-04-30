@@ -66,8 +66,28 @@ fun HomeScreen() {
             color = Color.DarkGray,
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(bottom = dimensionResource(id = R.dimen.padding_extra_large))
+                .padding(bottom = dimensionResource(id = R.dimen.padding_large))
         )
+
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = dimensionResource(id = R.dimen.padding_extra_large)),
+            horizontalAlignment = Alignment.Start
+        ) {
+            InfoField(
+                label = stringResource(id = R.string.label_email),
+                value = stringResource(id = R.string.value_email)
+            )
+            InfoField(
+                label = stringResource(id = R.string.label_phone),
+                value = stringResource(id = R.string.value_phone)
+            )
+            InfoField(
+                label = stringResource(id = R.string.label_location),
+                value = stringResource(id = R.string.value_location)
+            )
+        }
 
         Button(
             onClick = { },
@@ -85,5 +105,26 @@ fun HomeScreen() {
                 color = Color.White
             )
         }
+    }
+}
+
+@Composable
+fun InfoField(label: String, value: String) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(bottom = dimensionResource(id = R.dimen.padding_main))
+    ) {
+        Text(
+            text = label,
+            fontWeight = FontWeight.Bold,
+            fontSize = 16.sp,
+            color = Color.DarkGray
+        )
+        Text(
+            text = value,
+            fontSize = 16.sp,
+            color = Color.Gray
+        )
     }
 }
